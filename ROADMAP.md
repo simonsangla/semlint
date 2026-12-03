@@ -29,10 +29,11 @@ Tests: `pytest -q` runs 42 tests in `tests/`.
   than the code does.
 - **Standalone HTML app.** A standalone HTML app is the fallback if the Streamlit look is too
   generic; it remains available later.
+- Local execution of the formulas on a SQLite file or in memory, for the mutation set.
 
 ## Not planned (out of scope)
 
-- Real warehouse or database connection, and credentials.
+- Connection to a warehouse, and credentials.
 - New scoring rules: the eight rules stay as they are.
 - Auth, multi-file projects, persistence, deployment.
 - Charts beyond the gauge and severity bar.
