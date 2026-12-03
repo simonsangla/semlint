@@ -2,7 +2,7 @@
 
 semlint is a local-only audit for semantic-layer and metric definitions. This roadmap lists
 what is shipped (with its commit), what is still open (with the file that says so), and what is
-out of scope. Every item cites a commit or a file in this repo. Priorities are the maintainer's.
+out of scope. Shipped items cite a commit or a file in this repo. Priorities are the maintainer's.
 
 ## Shipped
 
@@ -23,20 +23,16 @@ Tests: `pytest -q` runs 42 tests in `tests/`.
 ## Open
 
 - **Warehouse connection wording.** `app.py` says "Connect a warehouse to diff declared values"
-  (around line 209). The redesign spec puts a warehouse connection out of scope
-  (`docs/superpowers/specs/2026-06-23-semlint-diff-redesign-design.md`, section "Out of scope").
+  (around line 209). The redesign puts a warehouse connection out of scope
+  (see "Not planned" below).
   Decide: keep it as a future feature, or change the sentence. Until then the UI promises more
   than the code does.
-- **Standalone HTML app.** The spec's risks section says a standalone HTML app is the fallback if
-  the Streamlit look is too generic, and "remains available later".
-- **Plan files still show unchecked boxes.** The two plans in `docs/superpowers/plans/` have
-  `- [ ]` steps, but the shipped commits above cover them. Tick the steps with evidence, or move
-  the plans to an archive folder.
+- **Standalone HTML app.** A standalone HTML app is the fallback if the Streamlit look is too
+  generic; it remains available later.
 
-## Not planned (out of scope, from the spec)
+## Not planned (out of scope)
 
-- Real warehouse or database connection, and credentials
-  (`docs/superpowers/specs/2026-06-23-semlint-diff-redesign-design.md`, "Out of scope").
-- New scoring rules: the eight rules stay as they are (same spec).
-- Auth, multi-file projects, persistence, deployment (same spec; the v0 plan also says do not deploy).
-- Charts beyond the gauge and severity bar (same spec).
+- Real warehouse or database connection, and credentials.
+- New scoring rules: the eight rules stay as they are.
+- Auth, multi-file projects, persistence, deployment.
+- Charts beyond the gauge and severity bar.
